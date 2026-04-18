@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todoリスト</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todoリスト</h1>
+
+    <!-- 入力フォーム -->
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="やることを入力..." autocomplete="off">
+      <button type="submit">追加</button>
+    </form>
+
+    <!-- フィルタータブ -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">すべて</button>
+      <button class="filter-btn" data-filter="active">未完了</button>
+      <button class="filter-btn" data-filter="completed">完了済み</button>
+    </div>
+
+    <!-- Todoリスト -->
+    <ul id="todo-list"></ul>
+
+    <!-- 残件数 -->
+    <p id="remaining"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
